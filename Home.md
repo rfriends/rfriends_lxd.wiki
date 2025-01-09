@@ -48,26 +48,21 @@ lxd導入済みの場合は飛ばしてください。
 ```  
 ２）ssh,timezoneの設定  
   
-コンテナ側で以下のコマンドを実行  
-  
-・ssh-serverのインストール  
-  
-・タイムゾーンを日本に設定  
+コンテナ側で以下のコマンドを実行   
 ```  
-$ sudo apt install wget  
-$ cd ~/  
-$ rm ./rfriends3_lxc.sh  
-$ wget http://rfriends.s1009.xrea.com/storage/rfriends3_lxc.sh  
-$ sh rfriends3_lxc.sh  
+$ sudo apt-get install openssh-server -y  
+$ sudo timedatectl set-timezone Asia/Tokyo
 ```  
 ３）rfriendsのインストール  
   
 コンテナ側で以下のコマンドを実行  
 ```  
 $ cd ~/  
-$ rm ./rfriends3_ubuntu.sh  
-$ wget http://rfriends.s1009.xrea.com/storage/rfriends3_ubuntu.sh  
-$ sh rfriends3_ubuntu.sh  
+$ rm -rf rfriends3_lxc
+# sudo apt-get install git -y  
+$ git clone https://github.com/rfriends/rfriends_lxc.git
+$ cd rfriends_lxc  
+$ sh rfriends_lxc.sh  
 ```  
 ４）rfriendsの起動  
   
