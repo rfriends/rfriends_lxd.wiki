@@ -1,14 +1,9 @@
-このページは以下に移動しました。        
-https://github.com/rfriends/rfriends_lxc/wiki     
-        
-        
-rfriends3のインストール手順（LXD/LXC編）  
+## rfriends3のインストール手順（LXD/LXC編）  
   
-　LXDでrfriends3の環境を作ってみました。  
-  
+　LXDでrfriends3の環境を作ってみました。    
 　LXDに関しては初心者ですので、突っ込みどころ満載だと思います。  
   
-１．ホスト側の設定  
+## １．ホスト側の設定  
     
 　ホストはUbuntu 22.04.2 LTSで行いました。  
   
@@ -16,8 +11,9 @@ rfriends3のインストール手順（LXD/LXC編）
     
 lxd導入済みの場合は飛ばしてください。  
   
+```
 # snap install lxd  
-  
+```  
 ２）初期化とコンテナ作成  
     
 今回は、基本的に省略時設定で進めます。すべてリターンでOK.  
@@ -26,7 +22,7 @@ lxd導入済みの場合は飛ばしてください。
 # lxd init   
 # lxc launch images:ubuntu/22.04 rfriends3  
 ```  
-２．ユーザradioの作成  
+## ２．ユーザradioの作成  
     
 １）コンテナの起動  
     
@@ -42,7 +38,7 @@ lxd導入済みの場合は飛ばしてください。
 # gpasswd -a radio sudo  
 # exit  
 ```  
-３．rfriendsのインストール  
+## ３．rfriendsのインストール  
     
 １）ユーザradioでログイン  
     
@@ -81,7 +77,7 @@ $ cd ~/rfriends3
 $ sh rf3server.sh  
 XXX.XXX.XXX.XXX:8000  
 ```  
-４．その他  
+## ４．その他  
   
 以上で、ホストのWEBブラウザから  
   
