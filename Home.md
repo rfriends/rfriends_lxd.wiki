@@ -46,6 +46,8 @@ $ sudo lxc exec rfriends3 -- /bin/bash
 # gpasswd -a radio sudo  
 # exit  
 ```  
+ゆーざの作成が完了したら、exitでコンテナからホストに戻ってください。  
+  
 ## ３．rfriendsのインストール  
     
 以下のコマンドを実行し、ユーザradioでログインします。  
