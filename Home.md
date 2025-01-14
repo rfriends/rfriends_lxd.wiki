@@ -58,11 +58,10 @@ $ git clone https://github.com/rfriends/rfriends_ubuntu.git
 $ cd rfriends_ubuntu  
 $ sh rfriends_ubuntu.sh  
 finished  
-```
+  
 $ hostname -i  
-```
 IPアドレスが表示されます。  
-```
+  
 $ exit  
 ```  
 exitしてもコンテナは動作したままです。
