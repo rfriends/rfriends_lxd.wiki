@@ -17,6 +17,7 @@ lxd導入済みの場合は飛ばしてください。
 初期化(init)に関しては、基本的に省略時設定で進めます。  
 すべてリターンでOK.  
 ```
+ホスト：  
 $ sudo snap install lxd  
 $ sudo lxd init   
 ```  
@@ -24,33 +25,38 @@ $ sudo lxd init
     
 rfriends3というubuntu 24.04のコンテナを作成します。  
 ```  
+ホスト：  
 $ sudo lxc launch ubuntu/24.04 rfriends3  
 Creating rfriends3
 Starting rfriends3
 ```  
 ## ２．ユーザの作成  
     
-ホスト側で以下のコマンドを実行し、コンテナにrootでログインします。  
+以下のコマンドを実行し、コンテナにrootでログインします。  
 ```  
+ホスト：  
 $ sudo lxc exec rfriends3 -- /bin/bash  
 ```  
     
-コンテナ側で以下のコマンドを実行し、ユーザを作成します。  
+以下のコマンドを実行し、ユーザを作成します。  
 ユーザはradio、パスワードはpassと仮定します。    
-```  
+```
+コンテナ：    
 # adduser radio  
 # gpasswd -a radio sudo  
 # exit  
 ```  
 ## ３．rfriendsのインストール  
     
-ホスト側で以下のコマンドを実行し、ユーザradioでログインします。  
+以下のコマンドを実行し、ユーザradioでログインします。  
 ```  
+ホスト：  
 $ sudo lxc exec rfriends3 -- su radio  
 ```  
   
-コンテナ側で以下のコマンドを実行し、rfriends3をインストールします。  
+以下のコマンドを実行し、rfriends3をインストールします。  
 ```  
+コンテナ：  
 $ cd ~/  
 $ rm -rf rfriends3_ubuntu
 # sudo apt-get install git -y  
