@@ -67,7 +67,7 @@ $ cd rfriends_ubuntu
 $ sh rfriends_ubuntu.sh  
 finished  
   
-$ hostname -i  
+$ hostname -I  
 IPアドレスが表示されます。  
   
 $ exit  
