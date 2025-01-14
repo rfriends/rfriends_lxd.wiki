@@ -28,7 +28,7 @@ Starting rfriends3
     
 １）コンテナの起動  
     
-ホスト側で以下のコマンドを実行  
+ホスト側で以下のコマンドを実行（roorでログイン）  
 ```  
 # lxc exec rfriends3 -- /bin/bash  
 ```  
