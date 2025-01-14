@@ -34,7 +34,7 @@ Starting rfriends3
 ```  
 ２）ユーザradioの作成  
     
-　コンテナ側で以下のコマンドを実行
+　コンテナ側で以下のコマンドを実行  
 　ユーザはradio、パスワードはpassと仮定します。    
 ```  
 # adduser radio  
