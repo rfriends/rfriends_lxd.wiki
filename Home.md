@@ -2,28 +2,28 @@
   
 　LXDでrfriends3の環境を作ってみました。    
 　LXDに関しては初心者ですので、突っ込みどころ満載だと思います。  
+   
+> [!CAUTION]
+> ホスト側とコンテナ側を混同しやすいので注意が必要です。  
   
 ## １．ホスト側の設定  
     
 　ホストはUbuntu 24.04.1 LTSで行いました。  
   
-１）LXDインストール  
+１）LXDインストールと初期化  
     
 lxd導入済みの場合は飛ばしてください。  
   
+初期化(init)に関しては、基本的に省略時設定で進めます。  
+すべてリターンでOK.  
 ```
 $ sudo snap install lxd  
-```  
-２）初期化とコンテナ作成  
-    
-今回は、基本的に省略時設定で進めます。すべてリターンでOK.  
-初期化して、rfriends3というコンテナを作成します。  
-   
-> [!CAUTION]
-> ホスト側とコンテナ側を混同しやすいので注意が必要です。  
-  
-```  
 $ sudo lxd init   
+```  
+２）とコンテナ作成  
+    
+rfriends3というコンテナを作成します。  
+```  
 $ sudo lxc launch ubuntu/24.04 rfriends3  
 Creating rfriends3
 Starting rfriends3
