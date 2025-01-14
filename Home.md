@@ -30,14 +30,12 @@ Starting rfriends3
 ```  
 ## ２．ユーザradioの作成  
     
-rfriends3コンテナを起動し、ユーザradioを作成します。    
-    
-ホスト側で以下のコマンドを実行（rootでログイン）  
+ホスト側で以下のコマンドを実行し、コンテナにrootでログインします。  
 ```  
 $ sudo lxc exec rfriends3 -- /bin/bash  
 ```  
     
-コンテナ側で以下のコマンドを実行  
+コンテナ側で以下のコマンドを実行し、ユーザを作成します。  
 ユーザはradio、パスワードはpassと仮定します。    
 ```  
 # adduser radio  
