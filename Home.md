@@ -85,6 +85,8 @@ $ sudo lxc stop rfriends3
 ```
 です。  
    
+> [!CAUTION]
+> ホスト側とコンテナ側を混同しやすいので注意が必要です。  
   
 以上  
   
