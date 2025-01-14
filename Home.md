@@ -44,6 +44,7 @@ $ sudo lxc exec rfriends3 -- /bin/bash
 コンテナ：    
 # adduser radio  
 # gpasswd -a radio sudo  
+$ passwd radio  
 # exit  
 ```  
 ユーザの作成が完了したら、exitでコンテナからホストに戻ってください。  
