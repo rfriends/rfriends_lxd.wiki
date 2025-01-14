@@ -47,7 +47,7 @@ Starting rfriends3
     
 　ホスト側で以下のコマンドを実行  
 ```  
-$ sudo lxc exec rfriends3 -- su --login radio  
+$ sudo lxc exec rfriends3 -- su radio  
 ```  
   
 ２）rfriendsのインストール  
