@@ -26,7 +26,7 @@ $ sudo lxd init
 rfriends3というubuntu 24.04のコンテナを作成します。  
 ```  
 ホスト：  
-$ sudo lxc launch ubuntu/24.04 rfriends3  
+$ sudo lxc launch ubuntu:24.04 rfriends3  
 Creating rfriends3
 Starting rfriends3
 ```  
