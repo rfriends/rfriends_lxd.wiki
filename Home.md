@@ -37,13 +37,19 @@ Starting rfriends3
 ホスト：  
 $ sudo lxc exec rfriends3 -- /bin/bash  
 ```  
-    
+  
+以下のコマンドを実行し、タイムゾーンを設定します。    
+```
+コンテナ：    
+# ln -sf /usr/share/zoneinfo/Asia/Tokyo /etc/localtime  
+``` 
+  
 以下のコマンドを実行し、ユーザを作成します。  
 ユーザはradio、パスワードはpassと仮定します。    
 ```
 コンテナ：    
 # adduser radio  
-$ passwd radio  
+# passwd radio  
 # gpasswd -a radio sudo  
 # exit  
 ```  
