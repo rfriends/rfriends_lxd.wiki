@@ -1,26 +1,28 @@
-## rfriends3のインストール手順（LXD/LXC編）  
+## rfriends3のインストール手順(LXD編）  
   
 　LXDでrfriends3の環境を作ってみました。    
 　LXDに関しては初心者ですので、突っ込みどころ満載だと思います。  
   
 ## １．ホスト側の設定  
     
-　ホストはUbuntu 22.04.2 LTSで行いました。  
+　ホストはUbuntu 24.04.1 LTSで行いました。  
   
 １）LXDインストール  
     
 lxd導入済みの場合は飛ばしてください。  
   
 ```
-# snap install lxd  
+$ sudo snap install lxd  
 ```  
 ２）初期化とコンテナ作成  
     
 今回は、基本的に省略時設定で進めます。すべてリターンでOK.  
 初期化して、rfriends3というコンテナを作成します。  
 ```  
-# lxd init   
-# lxc launch images:ubuntu/22.04 rfriends3  
+$ sudo lxd init   
+$ sudo lxc launch ubuntu/24.04 rfriends3  
+Creating rfriends3
+Starting rfriends3
 ```  
 ## ２．ユーザradioの作成  
     
@@ -32,7 +34,8 @@ lxd導入済みの場合は飛ばしてください。
 ```  
 ２）ユーザradioの作成  
     
-　コンテナ側で以下のコマンドを実行  
+　コンテナ側で以下のコマンドを実行
+　ユーザはradio、パスワードはpassと仮定します。    
 ```  
 # adduser radio  
 # gpasswd -a radio sudo  
@@ -44,41 +47,35 @@ lxd導入済みの場合は飛ばしてください。
     
 　ホスト側で以下のコマンドを実行  
 ```  
-# lxc exec rfriends3 -- su --login radio  
+$ sudo lxc exec rfriends3 -- su --login radio  
 ```  
-２）ssh,timezoneの設定  
   
-コンテナ側で以下のコマンドを実行   
-```  
-$ sudo apt-get install openssh-server -y  
-$ sudo timedatectl set-timezone Asia/Tokyo
-```  
-３）rfriendsのインストール  
+２）rfriendsのインストール  
   
 コンテナ側で以下のコマンドを実行  
 ```  
 $ cd ~/  
-$ rm -rf rfriends3_lxc
+$ rm -rf rfriends3_ubuntu
 # sudo apt-get install git -y  
-$ git clone https://github.com/rfriends/rfriends_lxc.git
-$ cd rfriends_lxc  
-$ sh rfriends_lxc.sh  
+$ git clone https://github.com/rfriends/rfriends_ubuntu.git
+$ cd rfriends_ubuntu  
+$ sh rfriends_ubuntu.sh  
+......
+finished  
+$ hostname -i  
+IPアドレスが表示される  
 ```  
-４）rfriendsの起動  
+    
+## ４．rfriends3の起動
   
-コンテナ側で以下のコマンドを実行  
-```  
-$ cd ~/rfriends3  
-$ sh rf3server.sh  
-XXX.XXX.XXX.XXX:8000  
-```  
-## ４．その他  
-  
-以上で、ホストのWEBブラウザから  
+ホストのWEBブラウザから  
   
 XXX.XXX.XXX.XXX:8000  
   
-でrfriends3が使えるようになります。 簡単ですね。   
+でrfriends3が使えるようになります。  
+使用法については
+[チュートリアル](https://github.com/rfriends/rfriends3/wiki/%EF%BC%90%EF%BC%90%EF%BC%8E%E3%83%81%E3%83%A5%E3%83%BC%E3%83%88%E3%83%AA%E3%82%A2%E3%83%AB)   
+を参照してください。
   
    
   
