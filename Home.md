@@ -18,6 +18,10 @@ $ sudo snap install lxd
     
 今回は、基本的に省略時設定で進めます。すべてリターンでOK.  
 初期化して、rfriends3というコンテナを作成します。  
+   
+> [!CAUTION]
+> ホスト側とコンテナ側を混同しやすいので注意が必要です。  
+  
 ```  
 $ sudo lxd init   
 $ sudo lxc launch ubuntu/24.04 rfriends3  
@@ -84,9 +88,6 @@ IPアドレス:8000
 $ sudo lxc stop rfriends3
 ```
 です。  
-   
-> [!CAUTION]
-> ホスト側とコンテナ側を混同しやすいので注意が必要です。  
   
 以上  
   
