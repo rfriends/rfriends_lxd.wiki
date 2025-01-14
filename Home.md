@@ -28,7 +28,7 @@ $ sudo lxc launch ubuntu/24.04 rfriends3
 Creating rfriends3
 Starting rfriends3
 ```  
-## ２．ユーザradioの作成  
+## ２．ユーザの作成  
     
 ホスト側で以下のコマンドを実行し、コンテナにrootでログインします。  
 ```  
