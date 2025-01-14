@@ -75,7 +75,7 @@ exitしてもコンテナは動作したままです。
 IPアドレス:8000  
   
 でrfriends3が使えるようになります。  
-使用法については
+使用法については  
 [チュートリアル](https://github.com/rfriends/rfriends3/wiki/%EF%BC%90%EF%BC%90%EF%BC%8E%E3%83%81%E3%83%A5%E3%83%BC%E3%83%88%E3%83%AA%E3%82%A2%E3%83%AB)   
 を参照してください。
   
