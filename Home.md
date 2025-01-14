@@ -22,7 +22,7 @@ $ sudo lxd init
 ```  
 ２）コンテナ作成  
     
-rfriends3というコンテナを作成します。  
+rfriends3というubuntu 24.04のコンテナを作成します。  
 ```  
 $ sudo lxc launch ubuntu/24.04 rfriends3  
 Creating rfriends3
@@ -30,16 +30,15 @@ Starting rfriends3
 ```  
 ## ２．ユーザradioの作成  
     
-１）コンテナの起動  
+rfriends3コンテナを起動し、ユーザradioを作成します。    
     
-ホスト側で以下のコマンドを実行（roorでログイン）  
+ホスト側で以下のコマンドを実行（rootでログイン）  
 ```  
-# lxc exec rfriends3 -- /bin/bash  
+$ sudo lxc exec rfriends3 -- /bin/bash  
 ```  
-２）ユーザradioの作成  
     
-　コンテナ側で以下のコマンドを実行  
-　ユーザはradio、パスワードはpassと仮定します。    
+コンテナ側で以下のコマンドを実行  
+ユーザはradio、パスワードはpassと仮定します。    
 ```  
 # adduser radio  
 # gpasswd -a radio sudo  
@@ -47,16 +46,12 @@ Starting rfriends3
 ```  
 ## ３．rfriendsのインストール  
     
-１）ユーザradioでログイン  
-    
-　ホスト側で以下のコマンドを実行  
+ホスト側で以下のコマンドを実行し、ユーザradioでログインします。  
 ```  
 $ sudo lxc exec rfriends3 -- su radio  
 ```  
   
-２）rfriendsのインストール  
-  
-コンテナ側で以下のコマンドを実行  
+コンテナ側で以下のコマンドを実行し、rfriends3をインストールします。  
 ```  
 $ cd ~/  
 $ rm -rf rfriends3_ubuntu
@@ -64,10 +59,12 @@ $ rm -rf rfriends3_ubuntu
 $ git clone https://github.com/rfriends/rfriends_ubuntu.git
 $ cd rfriends_ubuntu  
 $ sh rfriends_ubuntu.sh  
-......
 finished  
+```
 $ hostname -i  
-IPアドレスが表示される  
+```
+IPアドレスが表示されます。  
+```
 $ exit  
 ```  
 exitしてもコンテナは動作したままです。
