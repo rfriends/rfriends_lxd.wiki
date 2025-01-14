@@ -30,7 +30,7 @@ $ sudo lxc launch ubuntu:24.04 rfriends3
 Creating rfriends3
 Starting rfriends3
 ```  
-## ２．ユーザの作成  
+## ２．タイムゾーンの設定とユーザの作成  
     
 以下のコマンドを実行し、コンテナにrootでログインします。  
 ```  
