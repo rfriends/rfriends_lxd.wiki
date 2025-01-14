@@ -20,7 +20,7 @@ lxd導入済みの場合は飛ばしてください。
 $ sudo snap install lxd  
 $ sudo lxd init   
 ```  
-２）とコンテナ作成  
+２）コンテナ作成  
     
 rfriends3というコンテナを作成します。  
 ```  
