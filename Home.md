@@ -85,8 +85,9 @@ IPアドレス:8000
 [チュートリアル](https://github.com/rfriends/rfriends3/wiki/%EF%BC%90%EF%BC%90%EF%BC%8E%E3%83%81%E3%83%A5%E3%83%BC%E3%83%88%E3%83%AA%E3%82%A2%E3%83%AB)   
 を参照してください。
   
-なお、コンテナを停止する場合は、ホスト側で  
+なお、コンテナを停止する場合は、  
 ```
+ホスト：
 $ sudo lxc stop rfriends3
 ```
 です。  
